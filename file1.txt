@@ -1,4 +1,4 @@
-File.1  created in master
+File.1  created in master and modified in branch2
 It can be either preparation of cash book or bankboo and some times both mergerd.
 It depends on the industry which maintains the cash or bank book. 
 Cash / bank is a part of current asset(liquid asset) needed
