@@ -1,0 +1,6 @@
+File 3 in matser.
+Similary, when gross profit ratio is converted from on sale to on cost,
+ then the groos profit precentage ratio , percentage rate should be detected from 100.
+
+ It is also an item of current asset, it is prepared only if the item of bills recevable is given in 
+ the problem and some possibile miissing informayion needed.
