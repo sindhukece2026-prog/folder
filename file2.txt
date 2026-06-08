@@ -1,0 +1,4 @@
+File 2 in Master.
+In the converion of gross profit ratio, 
+when gross profit ratio is converted from cost to on sale,
+ then gross profit precentage rate should be added to 100.
